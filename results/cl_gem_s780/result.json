@@ -1,0 +1,50 @@
+{
+  "model": "cl_gem_s780",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.9540990392367045,
+  "baseline": 0.8512629369894663,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.8613
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-29 05:19:55",
+  "extra": {
+    "til": [
+      0.9201388955116272,
+      0.9466019868850708,
+      0.9613526463508606,
+      0.9682539105415344,
+      0.9824841022491455,
+      0.9457626938819885
+    ],
+    "cil": [
+      0.1597222238779068,
+      0.3705501854419708,
+      0.45410627126693726,
+      0.43033507466316223,
+      0.6815286874771118,
+      0.9220339059829712
+    ],
+    "forgetting": 0.027383148670196533,
+    "ref_forgetting": 0.14974910020828247,
+    "prox": 0,
+    "scenario": "TIL",
+    "ref_sequential": 0.8512629369894663,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 780,
+    "train_min": 1.6,
+    "peak_vram_gb": 0.74,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.7150035401094418,
+  "last10_loss": 0.008645162120184357,
+  "steps": 100,
+  "gpu_h": 0.027,
+  "end": "2026-12-29 05:21:32"
+}
